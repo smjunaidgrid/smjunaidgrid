@@ -1,8 +1,7 @@
 <h1 align="center">Hi 👋, I'm Mohammed Junaid Shaik</h1>
 
 <p align="center">
-  <b>Python Full Stack Intern @ Grid Dynamics</b><br>
-  January 2026 – July 2026
+  <b> Junior Software Engineer @ Grid Dynamics</b><br>
 </p>
 
 <p align="center">
